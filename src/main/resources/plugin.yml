@@ -1,0 +1,5 @@
+# Plugin configuration file
+name: ClusterPlugin
+version: 1.0
+main: com.cluster.ClusterPlugin
+api-version: 1.13
